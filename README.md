@@ -138,8 +138,6 @@ ADPSFC 240   20260107_070000   19.4321 -99.1234      0 156   0    10 0      50.5
 | NOX      | 140       | Óxidos de nitrógeno |
 | NO       | 141       | Óxido nítrico |
 | NO2      | 142       | Dióxido de nitrógeno |
-| PM1      | 156       | Partículas < 1µm |
-| PM2      | 157       | Partículas < 2.5µm |
 | PM2.5    | 157       | Partículas < 2.5µm |
 | PM10     | 156       | Partículas < 10µm |
 
@@ -296,24 +294,30 @@ awk '{print $3}' output/*.txt | grep -E '^[0-9]{8}_[0-9]{6}$' | wc -l
 
 ```text
 # Estadísticas de conversión SINAICA a MET
-# Fecha: 2026-05-29 12:30:00
+# Fecha: viernes, 29 de mayo de 2026, 13:20:57 CST
+# Script: process_sinaica_to_met.sh
+# Versión: 2.0
 
 CONFIGURACIÓN:
   Valor nulo: -9999.00
   Offset UTC por defecto: -6
   Conversión: Hora LOCAL → UTC (sin horario de verano)
+  Formato: MET v8.1.1 compatible
 
 RESUMEN POR CIUDAD:
-CDMX: 15234 registros (UTC-6)
+CDMX: 379011 registros (UTC-6)
+Hidalgo: 168830 registros (UTC-6)
+Mexico: 48546 registros (UTC-6)
 Queretaro: 8921 registros (UTC-6)
 Guadalajara: 7643 registros (UTC-6)
 Monterrey: 6542 registros (UTC-6)
 
-TOTAL REGISTROS: 38340
+TOTAL REGISTROS: 881875
 
 ESTADÍSTICAS DE VALORES NULOS:
-CDMX_ADPSFC_2026.txt: 2345 valores nulos
-Queretaro_ADPSFC_2026.txt: 1234 valores nulos
+CDMX_ADPSFC_2026.txt: 34580 valores nulos
+Hidalgo_ADPSFC_2026.txt: 11929 valores nulos
+Mexico_ADPSFC_2026.txt: 4720 valores nulos
 ```
 
 ## 🛠️ Solución de Problemas
